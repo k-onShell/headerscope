@@ -1,0 +1,15 @@
+{
+  "name": "headerscope",
+  "version": "1.0.0",
+  "description": "Grades a website's security headers and cookies and explains how to fix them",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "headerscope": "bin/headerscope.js" },
+  "exports": "./src/audit.js",
+  "files": ["bin", "src"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node bin/headerscope.js",
+    "test": "node --test"
+  }
+}
